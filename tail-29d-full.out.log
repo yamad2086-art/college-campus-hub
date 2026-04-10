@@ -1,0 +1,8 @@
+
+ ⛅️ wrangler 4.80.0
+───────────────────
+Connected to deployment 29d2b8ee-c5cd-4c9d-8cd5-c97af47319af, waiting for logs...
+GET https://29d2b8ee.hii-pages.pages.dev/ - Ok @ 4/7/2026, 1:07:11 PM
+  (error) ⨯ ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js
+GET https://hii-pages.pages.dev/ - Ok @ 4/7/2026, 1:11:13 PM
+  (error) ⨯ ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js

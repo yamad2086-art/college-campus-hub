@@ -1,0 +1,3 @@
+module.exports=[93090,a=>{"use strict";var b=a.i(87924);function c(...a){return a.filter(Boolean).join(" ")}a.s(["TinyBadge",0,function({children:a,tone:d="neutral"}){return(0,b.jsx)("span",{className:c("inline-flex items-center rounded-full px-3 py-1 text-sm font-medium","brand"===d?"bg-brand-soft text-brand":"accent"===d?"bg-accent-soft text-accent":"bg-[#f7f2e8] text-foreground"),children:a})},"cx",0,c])}];
+
+//# sourceMappingURL=src_components_portal-ui_tsx_0vdj58t._.js.map

@@ -1,0 +1,120 @@
+{
+    "wallTime": 75,
+    "cpuTime": 73,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ac855816-3ff1-49bb-b86c-2969dbb49172"
+    },
+    "scriptName": "pages-worker--12392075-production",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [
+        {
+            "message": [
+                "⨯",
+                "ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js"
+            ],
+            "level": "error",
+            "timestamp": 1775582991316
+        }
+    ],
+    "eventTimestamp": 1775582991165,
+    "event": {
+        "request": {
+            "url": "https://ddc0be43.hii-pages.pages.dev/?t=json",
+            "method": "GET",
+            "headers": {
+                "accept": "*/*",
+                "accept-encoding": "gzip, br",
+                "cache-control": "max-age=259200",
+                "cf-connecting-ip": "204.128.182.26",
+                "cf-ipcountry": "US",
+                "cf-ray": "9e8ac1beba92acc5",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "host": "ddc0be43.hii-pages.pages.dev",
+                "user-agent": "curl/8.13.0",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "204.128.182.26"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/1.1",
+                "requestPriority": "",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 1,
+                "clientQuicRtt": 0,
+                "colo": "EWR",
+                "asn": 397263,
+                "asOrganization": "Techloq Limited",
+                "country": "US",
+                "isEUCountry": false,
+                "city": "New York City",
+                "continent": "NA",
+                "region": "New York",
+                "regionCode": "NY",
+                "timezone": "America/New_York",
+                "longitude": "-74.00597",
+                "latitude": "40.71427",
+                "postalCode": "10001",
+                "metroCode": "501",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-AES256-GCM-SHA384",
+                "tlsClientRandom": "MYQ4Nt6TFeuMdn80/ihJ0FLDv1sA1nJN20YROSG7Gks=",
+                "tlsClientCiphersSha1": "/cDbvDj1ZF2EBv8kwSszw/VPDOI=",
+                "tlsClientExtensionsSha1": "3T2DbxlwsHKAM3nhMToXFuFT6G0=",
+                "tlsClientExtensionsSha1Le": "b3tVPXS5O2pdWIoD+kUXy7vqvrk=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "b24466c777351fdf1a39a3ce6bf91c3837966095b0787d5d1d5b3081e3d50a57e1eef1cf294e08c9a675d1f626102fe4",
+                    "serverHandshake": "1113dcc9d97c8acb9e9b603cc81a0dae6542b4eb6a30b201c274040d1727b3fe7eba5280b2cac8382e6735bffb5d4c08",
+                    "clientFinished": "0af89ec28fce4b1197c6aadc82e01b2137cce7f88acd5d4dafee86743c81520ca0bdf3c71360660f1849396d3b4ebb03",
+                    "serverFinished": "445229ad804948bc41c0b83eee7a0dc131bbf16ee9ee5195eaed3d940474a7a78a67fdf21c8c733616eb81e3917c3847"
+                },
+                "tlsClientHelloLength": "331",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "Security",
+                "edgeL4": {
+                    "deliveryRate": 1701527
+                },
+                "pagesHostName": "ddc0be43.hii-pages.pages.dev",
+                "botManagement": {
+                    "corporateProxy": false,
+                    "verifiedBot": false,
+                    "jsDetection": {
+                        "passed": false
+                    },
+                    "staticResource": false,
+                    "detectionIds": {},
+                    "score": 99
+                }
+            }
+        },
+        "response": {
+            "status": 500
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/login/route": "/api/auth/login",
+  "/api/auth/signup/route": "/api/auth/signup",
+  "/api/bootstrap-db/route": "/api/bootstrap-db",
+  "/api/quickbooks/callback/route": "/api/quickbooks/callback",
+  "/api/quickbooks/connect/route": "/api/quickbooks/connect",
+  "/dashboard/classes/page": "/dashboard/classes",
+  "/dashboard/finance/page": "/dashboard/finance",
+  "/dashboard/open-live-room/route": "/dashboard/open-live-room",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/people/page": "/dashboard/people",
+  "/dashboard/schedule/page": "/dashboard/schedule",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/dashboard/update-host-email/route": "/dashboard/update-host-email",
+  "/favicon.ico/route": "/favicon.ico",
+  "/live/[classId]/[mode]/page": "/live/[classId]/[mode]",
+  "/login/page": "/login",
+  "/page": "/",
+  "/payment/page": "/payment"
+}

@@ -1,0 +1,22 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/auth/signup/route": "app/api/auth/signup/route.js",
+  "/api/bootstrap-db/route": "app/api/bootstrap-db/route.js",
+  "/api/quickbooks/callback/route": "app/api/quickbooks/callback/route.js",
+  "/api/quickbooks/connect/route": "app/api/quickbooks/connect/route.js",
+  "/dashboard/classes/page": "app/dashboard/classes/page.js",
+  "/dashboard/finance/page": "app/dashboard/finance/page.js",
+  "/dashboard/open-live-room/route": "app/dashboard/open-live-room/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/people/page": "app/dashboard/people/page.js",
+  "/dashboard/schedule/page": "app/dashboard/schedule/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/dashboard/update-host-email/route": "app/dashboard/update-host-email/route.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/live/[classId]/[mode]/page": "app/live/[classId]/[mode]/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/payment/page": "app/payment/page.js"
+}

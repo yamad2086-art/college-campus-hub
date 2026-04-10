@@ -1,0 +1,15 @@
+
+ ⛅️ wrangler 4.81.1
+───────────────────
+Successfully created tail, expires at 2026-04-11T04:02:21Z
+Connected to hii, waiting for logs...
+GET https://hii.fogelhindy-commits.workers.dev/ - Ok @ 4/10/2026, 6:26:25 PM
+  (error) ⨯ ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js
+FatalError: Tail disconnected, exiting.
+    at createFatalError (C:\Users\Fogal\AppData\Local\npm-cache\_npx\90c950eed7c61723\node_modules\wrangler\wrangler-dist\cli.js:793:12)
+    at Timeout._onTimeout (C:\Users\Fogal\AppData\Local\npm-cache\_npx\90c950eed7c61723\node_modules\wrangler\wrangler-dist\cli.js:286800:21)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7) {
+  telemetryMessage: 'Tail disconnected, exiting.',
+  code: 1
+}

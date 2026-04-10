@@ -1,0 +1,19 @@
+(node:26396) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). The promise rejected with the reason:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:421:11)
+    at Object.spawn (node:child_process:796:9)
+    at ensureServiceIsRunning (C:\Users\Fogal\Documents\MixPad BeatMaker Compositions\college-campus-hub\node_modules\wrangler\node_modules\esbuild\lib\main.js:1978:29)
+    at startSyncServiceWorker (C:\Users\Fogal\Documents\MixPad BeatMaker Compositions\college-campus-hub\node_modules\wrangler\node_modules\esbuild\lib\main.js:2184:19)
+    at Object.<anonymous> (C:\Users\Fogal\Documents\MixPad BeatMaker Compositions\college-campus-hub\node_modules\wrangler\node_modules\esbuild\lib\main.js:2225:3)
+    at Module._compile (node:internal/modules/cjs/loader:1804:14)
+    at Object..js (node:internal/modules/cjs/loader:1936:10)
+    at Module.load (node:internal/modules/cjs/loader:1525:32)
+    at Module._load (node:internal/modules/cjs/loader:1327:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+
+ ⛅️ wrangler 4.80.0
+───────────────────
+
+

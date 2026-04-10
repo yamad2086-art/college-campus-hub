@@ -1,0 +1,8 @@
+
+ ⛅️ wrangler 4.80.0
+───────────────────
+Connected to deployment 22b72ad6-d1c3-42a5-8d25-c97f5ae86c97, waiting for logs...
+GET https://22b72ad6.hii-pages.pages.dev/?t=trace - Ok @ 4/7/2026, 1:22:25 PM
+  (error) ⨯ TypeError: components.ComponentMod.handler is not a function
+GET https://hii-pages.pages.dev/ - Ok @ 4/7/2026, 1:27:13 PM
+  (error) ⨯ ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js
