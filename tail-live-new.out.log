@@ -1,0 +1,108 @@
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "e2187182-0174-4f2d-8016-88b49ff9b10e"
+    },
+    "scriptName": "hii",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [
+        {
+            "message": [
+                "⨯",
+                "ChunkLoadError: Failed to load chunk server/chunks/ssr/[root-of-the-server]__09izwrj._.js from runtime for chunk server/app/page.js"
+            ],
+            "level": "error",
+            "timestamp": 1775859985251
+        }
+    ],
+    "eventTimestamp": 1775859985251,
+    "event": {
+        "request": {
+            "url": "https://hii.fogelhindy-commits.workers.dev/",
+            "method": "GET",
+            "headers": {
+                "accept-encoding": "gzip, br",
+                "cache-control": "max-age=259200",
+                "cf-connecting-ip": "204.128.182.26",
+                "cf-ipcountry": "US",
+                "cf-ray": "9ea52c4bba4557d4",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "host": "hii.fogelhindy-commits.workers.dev",
+                "user-agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "204.128.182.26"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/1.1",
+                "requestPriority": "",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 1,
+                "clientQuicRtt": 0,
+                "colo": "EWR",
+                "asn": 397263,
+                "asOrganization": "Techloq Limited",
+                "country": "US",
+                "isEUCountry": false,
+                "city": "New York City",
+                "continent": "NA",
+                "region": "New York",
+                "regionCode": "NY",
+                "timezone": "America/New_York",
+                "longitude": "-74.00597",
+                "latitude": "40.71427",
+                "postalCode": "10001",
+                "metroCode": "501",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-AES256-GCM-SHA384",
+                "tlsClientRandom": "S08aPInnTVghZ3RYxQ7uuw6J8GfHt8Qb5VjyUYl4R1I=",
+                "tlsClientCiphersSha1": "/cDbvDj1ZF2EBv8kwSszw/VPDOI=",
+                "tlsClientExtensionsSha1": "v4zjqgXJ34F+lWOs93adFUeCDp8=",
+                "tlsClientExtensionsSha1Le": "xC1nwQ68UvTUlLnry9pCyGCUomo=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "479b310804a4e7c195bcd7e083a969558014a9c168b39332188dee986887326cfa63927d5a29608f26074ebcd4df8382",
+                    "serverHandshake": "f8a92e4415c83c8a6cd7e7fabbddf8f2aae0bf9ca33ce360c84f4db45ca287199cd73d923d57f2e2627928f37a557439",
+                    "clientFinished": "d1b3439875a50016a8e1d25bfd92cea5a8b2171d740c05ae9885f6d53351b33a461a5b8ff903c3b1c1cff33888985fd7",
+                    "serverFinished": "e525060bfef66b85824eedf6930beff34c17f53e25af6ad955c202ff48a88d92fbe53a08ff052e18d6adbef3a21d6225"
+                },
+                "tlsClientHelloLength": "322",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "Security",
+                "edgeL4": {
+                    "deliveryRate": 2138847
+                }
+            }
+        },
+        "response": {
+            "status": 500
+        }
+    }
+}
